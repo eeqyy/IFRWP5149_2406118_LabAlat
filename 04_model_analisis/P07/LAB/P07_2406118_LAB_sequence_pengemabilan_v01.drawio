@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="ZkU8zABEL8KWyMJ8RU4K" name="Page-1">
-        <mxGraphModel dx="718" dy="719" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="488" dy="241" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -106,7 +106,7 @@
                 <mxCell id="c27" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="1. membuka fungsi Catat Pengembalian Peralatan" vertex="1">
                     <mxGeometry height="30" width="230" x="160" y="140" as="geometry"/>
                 </mxCell>
-                <mxCell id="c28" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c28" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=open;endFill=0;dashed=1;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="394" y="224" as="sourcePoint"/>
                         <mxPoint x="150" y="224" as="targetPoint"/>
@@ -115,7 +115,7 @@
                 <mxCell id="c29" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=bottom;fontSize=10;spacingLeft=0;spacingRight=0;spacingTop=0;spacingBottom=0;" value="2. menampilkan daftar peminjaman peralatan" vertex="1">
                     <mxGeometry height="30" width="230" x="160" y="192" as="geometry"/>
                 </mxCell>
-                <mxCell id="c30" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=1;" value="">
+                <mxCell id="c30" edge="1" parent="1" style="html=1;edgeStyle=none;rounded=0;strokeColor=#000000;endArrow=block;endFill=0;" value="">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="150" y="263" as="sourcePoint"/>
                         <mxPoint x="394" y="263" as="targetPoint"/>
